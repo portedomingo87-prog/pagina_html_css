@@ -1,0 +1,71 @@
+body {
+  background-color: hsl(332, 72%, 86%);
+}
+
+.attribution {
+  display: flex;
+  gap: 10px;
+  font-size: 15px; 
+  font-family: Arial, Helvetica, sans-serif;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.card {
+  background-color: white;
+  max-width: 600px;
+  padding: 30px;
+  border-radius: 15px;
+}
+
+img {
+  width: 600px;
+  border-radius: 30px;
+}
+
+h1,h2,h3 {
+  color: hsl(332, 51%, 32%);
+}
+
+table {
+  width: 500px;
+}
+
+th {
+  color: brown;
+}
+
+td {
+  color: brown;
+  font-family: Arial, sans-serif;
+}
+
+th,td {
+  border-bottom: 1px solid grey;
+  padding: 10px;
+}
+    
+.var {
+  background-color: hsl(330, 85%, 95%);
+  border-radius: 20px;
+  padding: 20px;
+  padding-left: 30px;
+}
+
+p {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+h3 {
+  font-size: 25px;
+}
