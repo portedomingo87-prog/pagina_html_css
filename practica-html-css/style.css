@@ -1,5 +1,7 @@
 body {
   background-color: hsl(332, 72%, 86%);
+  border: 3px solid white;
+  margin: 0;
 }
 
 .attribution {
@@ -30,7 +32,9 @@ body {
 
 img {
   width: 600px;
+  height: 500px;
   border-radius: 30px;
+  border: 2px solid hsl(332, 72%, 86%);
 }
 
 h1,h2,h3 {
