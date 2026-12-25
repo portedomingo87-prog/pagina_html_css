@@ -25,15 +25,18 @@ body {
 
 .card {
   background-color: white;
+  width: 100%;
   max-width: 600px;
   padding: 30px;
   border-radius: 15px;
+  box-sizing: border-box;
 }
 
 img {
-  width: 600px;
-  height: 500px;
-  border-radius: 30px;
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
   border: 2px solid hsl(332, 72%, 86%);
 }
 
@@ -42,20 +45,17 @@ h1,h2,h3 {
 }
 
 table {
-  width: 500px;
-}
-
-th {
-  color: brown;
+  width: 100%;
+  border-collapse: collapse;
 }
 
 td {
-  color: brown;
   font-family: Arial, sans-serif;
 }
 
 th,td {
   border-bottom: 1px solid grey;
+  color: brown;
   padding: 10px;
 }
     
