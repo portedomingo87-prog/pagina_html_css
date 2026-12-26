@@ -73,3 +73,44 @@ p {
 h3 {
   font-size: 25px;
 }
+
+/* Responsive para dispositivos moviles */
+@media (max-width: 600px) {
+
+body {
+  border: none;
+}
+
+.container {
+  padding: 15px 10px;
+}
+
+.card {
+  padding: 20px;
+  border-radius: 10px;
+}
+
+img {
+  border-radius: 10px;
+}
+
+h1 {
+  font-size: 25px;
+}
+
+h2 {
+  font-size: 20px;
+}
+
+p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.attribution {
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+}
